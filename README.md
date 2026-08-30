@@ -6,8 +6,7 @@
 
 1. **Shushant Tiwari** — 3CSE24 — 2410031232
 2. **Deepak Kumar** — 3CSE24 — 2410031228
-3. **Nikhil Chaudhary** — 3CSE24 — 2410031491
-4. **Satyam Tiwari** — 2CSE35 — 25SCS1003005312
+
 
 NetSage AI is an AI-assisted network troubleshooting prototype for Cisco-style
 lab scenarios. It combines structured network evidence, deterministic Python
